@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio - David Awe</title>
+    <title>David Awe — Cloud Engineer & Cybersecurity Professional</title>
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,15 +11,27 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Theme Transition Overlay -->
+    <div class="theme-transition-overlay" id="themeOverlay"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+
     <nav class="navbar">
         <div class="container">
-            <div class="nav-brand">David Awe</div>
+            <a href="#" class="nav-brand">
+                <span class="brand-bracket">&lt;</span>DA<span class="brand-bracket">/&gt;</span>
+            </a>
             <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#about" data-text="About">About</a></li>
+                <li><a href="#projects" data-text="Projects">Projects</a></li>
+                <li><a href="#experience" data-text="Experience">Experience</a></li>
+                <li><a href="#skills" data-text="Skills">Skills</a></li>
+                <li><a href="#certifications" data-text="Certifications">Certifications</a></li>
             </ul>
             <div class="nav-actions">
                 <button class="theme-toggle" aria-label="Toggle dark mode" id="themeToggle">
@@ -41,47 +53,55 @@
                 <div class="shape shape-1"></div>
                 <div class="shape shape-2"></div>
                 <div class="shape shape-3"></div>
+                <div class="shape shape-4"></div>
             </div>
         </div>
         <div class="container">
             <div class="hero-content">
+                <div class="hero-greeting">Hello, I'm</div>
                 <h1 class="hero-title">
-                    <span class="title-line">Cloud Engineer &</span>
-                    <span class="title-line">Cybersecurity Professional</span>
+                    <span class="hero-name glitch" data-text="David Awe">David Awe</span>
                 </h1>
+                <div class="hero-typewriter">
+                    <span class="typewriter-prefix">I build </span>
+                    <span class="typewriter-text" id="typewriter"></span>
+                    <span class="typewriter-cursor">|</span>
+                </div>
                 <p class="hero-subtitle">Building secure, scalable cloud infrastructure and advancing AI research</p>
                 
                 <!-- Social Links -->
                 <div class="hero-social">
-                    <a href="https://www.linkedin.com/in/davidawe" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link">
+                    <a href="https://www.linkedin.com/in/davidawe" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="social-link" data-tooltip="LinkedIn">
                         <i class="fab fa-linkedin-in"></i>
                     </a>
-                    <a href="https://github.com/davidaUT" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link">
+                    <a href="https://github.com/davidaUT" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="social-link" data-tooltip="GitHub">
                         <i class="fab fa-github"></i>
                     </a>
-                    <a href="mailto:davidawe00@gmail.com" aria-label="Email" class="social-link">
+                    <a href="mailto:davidawe00@gmail.com" aria-label="Email" class="social-link" data-tooltip="Email">
                         <i class="fas fa-envelope"></i>
                     </a>
                 </div>
                 
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">
+                    <a href="#projects" class="btn btn-primary magnetic">
                         <span>View Projects</span>
                         <i class="fas fa-arrow-right"></i>
                     </a>
-                    <a href="#contact" class="btn btn-secondary">
+                    <a href="#contact" class="btn btn-secondary magnetic">
                         <span>Get in Touch</span>
                         <i class="fas fa-envelope"></i>
                     </a>
-                    <a href="Resume/DavidResume.pdf" class="btn btn-outline" id="downloadResume" download>
+                    <a href="Resume/DavidResume.pdf" class="btn btn-outline magnetic" id="downloadResume" download>
                         <span>Download Resume</span>
                         <i class="fas fa-download"></i>
                     </a>
                 </div>
                 <div class="hero-scroll">
                     <a href="#about" class="scroll-indicator">
-                        <span>Scroll</span>
-                        <i class="fas fa-chevron-down"></i>
+                        <div class="mouse">
+                            <div class="mouse-wheel"></div>
+                        </div>
+                        <span>Scroll Down</span>
                     </a>
                 </div>
             </div>
@@ -89,10 +109,45 @@
     </header>
 
     <main>
+        <!-- Stats Banner -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item" data-count="7">
+                        <div class="stat-icon"><i class="fas fa-certificate"></i></div>
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                    <div class="stat-item" data-count="3">
+                        <div class="stat-icon"><i class="fas fa-cloud"></i></div>
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Cloud Platforms</div>
+                    </div>
+                    <div class="stat-item" data-count="5">
+                        <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Professional Roles</div>
+                    </div>
+                    <div class="stat-item" data-count="2">
+                        <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="stat-number">0</div>
+                        <div class="stat-label">Degrees Pursuing</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Wave Divider -->
+        <div class="wave-divider">
+            <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+                <path d="M0,60 C360,120 720,0 1080,60 C1260,90 1380,60 1440,60 L1440,120 L0,120 Z" fill="var(--bg-primary)"/>
+            </svg>
+        </div>
+
         <section id="about" class="section">
             <div class="container">
                 <h2 class="section-title">
-                    <span class="title-underline">About Me</span>
+                    <span class="title-underline gradient-text">About Me</span>
                 </h2>
                 <div class="about-content">
                     <div class="about-text">
@@ -103,22 +158,28 @@
                             My work focuses on infrastructure as code, cloud security, and AI integration. I'm particularly interested in the ethical implications of AI and data privacy, which I explore through research at UT Arlington Research Institute.
                         </p>
                         <div class="about-highlights">
-                            <div class="highlight-item">
-                                <i class="fas fa-cloud"></i>
+                            <div class="highlight-item tilt-card">
+                                <div class="highlight-icon-wrap">
+                                    <i class="fas fa-cloud"></i>
+                                </div>
                                 <div>
                                     <h4>Cloud Infrastructure</h4>
                                     <p>AWS, Azure, Terraform</p>
                                 </div>
                             </div>
-                            <div class="highlight-item">
-                                <i class="fas fa-shield-alt"></i>
+                            <div class="highlight-item tilt-card">
+                                <div class="highlight-icon-wrap">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
                                 <div>
                                     <h4>Cybersecurity</h4>
                                     <p>Security & Compliance</p>
                                 </div>
                             </div>
-                            <div class="highlight-item">
-                                <i class="fas fa-brain"></i>
+                            <div class="highlight-item tilt-card">
+                                <div class="highlight-icon-wrap">
+                                    <i class="fas fa-brain"></i>
+                                </div>
                                 <div>
                                     <h4>AI Research</h4>
                                     <p>LLMs & Privacy</p>
@@ -129,28 +190,31 @@
                 </div>
             </div>
         </section>
-        <section id="education" class="section">
+
+        <section id="education" class="section section-alt">
             <div class="container">
                 <h2 class="section-title">
-                    <span class="title-underline">Education</span>
+                    <span class="title-underline gradient-text">Education</span>
                 </h2>
                 <div class="education-grid">
-                    <div class="education-card">
+                    <div class="education-card tilt-card">
+                        <div class="card-glow"></div>
                         <div class="education-header">
                             <h3>Master of Science in Cybersecurity and Information Assurance</h3>
                             <span class="education-date">Expected May 2026</span>
                         </div>
-                        <p class="education-institution">Western Governors University</p>
-                        <p class="education-location">Salt Lake City, UT</p>
+                        <p class="education-institution"><i class="fas fa-university"></i> Western Governors University</p>
+                        <p class="education-location"><i class="fas fa-map-marker-alt"></i> Salt Lake City, UT</p>
                     </div>
 
-                    <div class="education-card">
+                    <div class="education-card tilt-card">
+                        <div class="card-glow"></div>
                         <div class="education-header">
                             <h3>Bachelor of Science in Computer Science</h3>
                             <span class="education-date">Expected May 2025</span>
                         </div>
-                        <p class="education-institution">University of Texas at Arlington</p>
-                        <p class="education-location">Arlington, TX</p>
+                        <p class="education-institution"><i class="fas fa-university"></i> University of Texas at Arlington</p>
+                        <p class="education-location"><i class="fas fa-map-marker-alt"></i> Arlington, TX</p>
                         <div class="coursework">
                             <h4>Related Coursework:</h4>
                             <ul class="coursework-list">
@@ -166,13 +230,100 @@
                         </div>
                     </div>
 
-                    <div class="education-card">
+                    <div class="education-card tilt-card">
+                        <div class="card-glow"></div>
                         <div class="education-header">
                             <h3>Honors Associate of Science & Associate of Art</h3>
                             <span class="education-date">May 2025</span>
                         </div>
-                        <p class="education-institution">Tarrant County College</p>
-                        <p class="education-location">Arlington, TX</p>
+                        <p class="education-institution"><i class="fas fa-university"></i> Tarrant County College</p>
+                        <p class="education-location"><i class="fas fa-map-marker-alt"></i> Arlington, TX</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-underline gradient-text">Featured Projects</span>
+                </h2>
+                <p class="section-subtitle">A showcase of my work in cloud infrastructure, AI, and cybersecurity</p>
+                <div class="projects-grid">
+                    <div class="project-card tilt-card">
+                        <div class="project-card-inner">
+                            <div class="project-number">01</div>
+                            <div class="project-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3>AI-Integrated ServiceNow Chatbot</h3>
+                            <p>Developed an AI chatbot using Natural Language Understanding on ServiceNow to enhance IT support interactions and ticket resolution.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">ServiceNow</span>
+                                <span class="project-tag">NLU</span>
+                                <span class="project-tag">AI</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-status"><i class="fas fa-building"></i> Enterprise Project</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card tilt-card">
+                        <div class="project-card-inner">
+                            <div class="project-number">02</div>
+                            <div class="project-icon">
+                                <i class="fas fa-cloud"></i>
+                            </div>
+                            <h3>Terraform AWS Infrastructure</h3>
+                            <p>Built modular Terraform configurations for deploying and maintaining scalable AWS infrastructure with automated CI/CD pipelines.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Terraform</span>
+                                <span class="project-tag">AWS</span>
+                                <span class="project-tag">IaC</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/davidaUT" target="_blank" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card tilt-card">
+                        <div class="project-card-inner">
+                            <div class="project-number">03</div>
+                            <div class="project-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <h3>Food Inventory Tracker</h3>
+                            <p>Built a ReactJS application with AI-powered features to track food inventory, reduce waste, and enhance meal planning efficiency.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">React</span>
+                                <span class="project-tag">OpenAI</span>
+                                <span class="project-tag">AWS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/davidaUT" target="_blank" class="project-link"><i class="fab fa-github"></i> View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card tilt-card">
+                        <div class="project-card-inner">
+                            <div class="project-number">04</div>
+                            <div class="project-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>LLM Privacy Research</h3>
+                            <p>Conducted research on how Large Language Models collect, store, and manage personal data, analyzing GDPR and HIPAA compliance implications.</p>
+                            <div class="project-tags">
+                                <span class="project-tag">LLMs</span>
+                                <span class="project-tag">Privacy</span>
+                                <span class="project-tag">Research</span>
+                            </div>
+                            <div class="project-links">
+                                <span class="project-status"><i class="fas fa-flask"></i> Active Research</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -181,15 +332,16 @@
         <section id="experience" class="section">
             <div class="container">
                 <h2 class="section-title">
-                    <span class="title-underline">Professional Experience</span>
+                    <span class="title-underline gradient-text">Professional Experience</span>
                 </h2>
                 <div class="experience-timeline">
                     <div class="experience-item">
                         <div class="experience-date">May 2025 – Present</div>
-                        <div class="experience-content">
+                        <div class="experience-content tilt-card">
+                            <div class="experience-badge current">Current</div>
                             <h3>Cloud Engineer</h3>
-                            <p class="experience-company">GM Financial</p>
-                            <p class="experience-location">Arlington, TX</p>
+                            <p class="experience-company"><i class="fas fa-building"></i> GM Financial</p>
+                            <p class="experience-location"><i class="fas fa-map-marker-alt"></i> Arlington, TX</p>
                             <ul class="experience-duties">
                                 <li>Deployed and maintained AWS infrastructure using Terraform as IaC</li>
                                 <li>Improved infrastructure deployment time through modular Terraform configurations</li>
@@ -199,10 +351,10 @@
 
                     <div class="experience-item">
                         <div class="experience-date">Oct 2024 – May 2025</div>
-                        <div class="experience-content">
+                        <div class="experience-content tilt-card">
                             <h3>Enterprise Architecture Intern</h3>
-                            <p class="experience-company">GM Financial</p>
-                            <p class="experience-location">Arlington, TX</p>
+                            <p class="experience-company"><i class="fas fa-building"></i> GM Financial</p>
+                            <p class="experience-location"><i class="fas fa-map-marker-alt"></i> Arlington, TX</p>
                             <ul class="experience-duties">
                                 <li>Developed and maintained enterprise architecture frameworks to align IT strategy with business objectives</li>
                                 <li>Collaborated with senior architects and IT teams to analyze and improve systems and workflows</li>
@@ -212,10 +364,11 @@
 
                     <div class="experience-item">
                         <div class="experience-date">Sep 2024 – Present</div>
-                        <div class="experience-content">
+                        <div class="experience-content tilt-card">
+                            <div class="experience-badge current">Current</div>
                             <h3>Undergraduate Researcher</h3>
-                            <p class="experience-company">UT Arlington Research Institute</p>
-                            <p class="experience-location">Arlington, TX</p>
+                            <p class="experience-company"><i class="fas fa-flask"></i> UT Arlington Research Institute</p>
+                            <p class="experience-location"><i class="fas fa-map-marker-alt"></i> Arlington, TX</p>
                             <ul class="experience-duties">
                                 <li>Conducted in-depth research on Large Language Models (LLMs), focusing on how they collect, store, and manage personal user information in various applications</li>
                                 <li>Analyzed and documented the ethical and legal implications of data collection by LLMs, including compliance with privacy regulations like GDPR and HIPAA</li>
@@ -225,10 +378,10 @@
 
                     <div class="experience-item">
                         <div class="experience-date">July 2024 – Sep 2024</div>
-                        <div class="experience-content">
+                        <div class="experience-content tilt-card">
                             <h3>Software Engineering Fellow</h3>
-                            <p class="experience-company">HeadStarter AI</p>
-                            <p class="experience-location">Remote</p>
+                            <p class="experience-company"><i class="fas fa-robot"></i> HeadStarter AI</p>
+                            <p class="experience-location"><i class="fas fa-globe"></i> Remote</p>
                             <ul class="experience-duties">
                                 <li>Contributed to the design and implementation of AI-driven projects during a competitive fellowship, using OpenAI, React, and AWS</li>
                                 <li>Built a ReactJS app for tracking food inventory, reducing waste and enhancing meal planning</li>
@@ -238,10 +391,10 @@
 
                     <div class="experience-item">
                         <div class="experience-date">May 2024 – Aug 2024</div>
-                        <div class="experience-content">
+                        <div class="experience-content tilt-card">
                             <h3>Cloud Engineer Intern</h3>
-                            <p class="experience-company">GM Financial</p>
-                            <p class="experience-location">Arlington, TX</p>
+                            <p class="experience-company"><i class="fas fa-building"></i> GM Financial</p>
+                            <p class="experience-location"><i class="fas fa-map-marker-alt"></i> Arlington, TX</p>
                             <ul class="experience-duties">
                                 <li>Created an AI-integrated ServiceNow chatbot using Natural Language Understanding to enhance user interaction and support</li>
                                 <li>Collaborated with cross-functional teams and gained valuable insight on troubleshooting Azure for our cloud customers during office hours, contributing to the success of cloud project</li>
@@ -255,41 +408,144 @@
         <section id="skills" class="section section-alt">
             <div class="container">
                 <h2 class="section-title">
-                    <span class="title-underline">Technical Expertise</span>
+                    <span class="title-underline gradient-text">Technical Expertise</span>
                 </h2>
                 <div class="skills-grid">
-                    <div class="skills-category">
-                        <h3>Programming Languages</h3>
-                        <div class="skills-tags">
-                            <span class="skill-tag">Python</span>
-                            <span class="skill-tag">HTML/CSS</span>
-                            <span class="skill-tag">C/C++</span>
-                            <span class="skill-tag">CSS</span>
-                            <span class="skill-tag">PowerShell</span>
-                            <span class="skill-tag">Bash</span>
-                            <span class="skill-tag">Azure CLI</span>
+                    <div class="skills-category tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="skill-category-header">
+                            <i class="fas fa-code"></i>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="skills-bars">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>Python</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>HTML / CSS</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>C / C++</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="75"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>PowerShell / Bash</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="80"></div>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="skills-category">
-                        <h3>Software Development</h3>
-                        <div class="skills-tags">
-                            <span class="skill-tag">Software Design</span>
-                            <span class="skill-tag">Development</span>
-                            <span class="skill-tag">Validation</span>
-                            <span class="skill-tag">Data Structures and Algorithms</span>
-                            <span class="skill-tag">Git</span>
-                            <span class="skill-tag">GitHub</span>
+                    <div class="skills-category tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="skill-category-header">
+                            <i class="fas fa-laptop-code"></i>
+                            <h3>Software Development</h3>
+                        </div>
+                        <div class="skills-bars">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>Software Design</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>Data Structures & Algorithms</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>Git / GitHub</span>
+                                    <span class="skill-percent">90%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="90"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>Validation & Testing</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="75"></div>
+                                </div>
+                            </div>
                         </div>
                     </div>
 
-                    <div class="skills-category">
-                        <h3>Cloud Infrastructure</h3>
-                        <div class="skills-tags">
-                            <span class="skill-tag">Amazon Web Services</span>
-                            <span class="skill-tag">Terraform (IaC)</span>
-                            <span class="skill-tag">Microsoft Azure</span>
-                            <span class="skill-tag">Azure-DevOps (CI/CD)</span>
+                    <div class="skills-category tilt-card">
+                        <div class="card-glow"></div>
+                        <div class="skill-category-header">
+                            <i class="fas fa-cloud"></i>
+                            <h3>Cloud Infrastructure</h3>
+                        </div>
+                        <div class="skills-bars">
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>Amazon Web Services</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>Microsoft Azure</span>
+                                    <span class="skill-percent">85%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>Terraform (IaC)</span>
+                                    <span class="skill-percent">80%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="80"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar-item">
+                                <div class="skill-bar-header">
+                                    <span>Azure DevOps (CI/CD)</span>
+                                    <span class="skill-percent">75%</span>
+                                </div>
+                                <div class="skill-bar-bg">
+                                    <div class="skill-bar-fill" data-width="75"></div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -299,11 +555,11 @@
         <section id="certifications" class="section">
             <div class="container">
                 <h2 class="section-title">
-                    <span class="title-underline">Professional Certifications</span>
+                    <span class="title-underline gradient-text">Professional Certifications</span>
                 </h2>
                 <p class="section-subtitle">Industry-recognized credentials validating expertise in cloud, security, and infrastructure</p>
                 <div class="certifications-grid">
-                    <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="azure-ai-102" data-provider="microsoft">
+                    <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/" target="_blank" rel="noopener noreferrer" class="certification-card tilt-card" data-cert="azure-ai-102" data-provider="microsoft">
                         <div class="cert-image-container">
                             <img src="images/certifications/azure-ai-102.png" alt="Azure AI Engineer Associate Certificate" class="cert-image" loading="lazy">
                             <div class="cert-overlay">
@@ -319,7 +575,7 @@
                         </div>
                     </a>
 
-                    <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="azure-fundamentals" data-provider="microsoft">
+                    <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/" target="_blank" rel="noopener noreferrer" class="certification-card tilt-card" data-cert="azure-fundamentals" data-provider="microsoft">
                         <div class="cert-image-container">
                             <img src="images/certifications/azure-fundamentals.png" alt="Azure Fundamentals Certificate" class="cert-image" loading="lazy">
                             <div class="cert-overlay">
@@ -335,7 +591,7 @@
                         </div>
                     </a>
 
-                    <a href="https://www.credly.com/org/amazon-web-services/badge/aws-cloud-quest-solutions-architect" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="aws-solutions-architect" data-provider="aws">
+                    <a href="https://www.credly.com/org/amazon-web-services/badge/aws-cloud-quest-solutions-architect" target="_blank" rel="noopener noreferrer" class="certification-card tilt-card" data-cert="aws-solutions-architect" data-provider="aws">
                         <div class="cert-image-container">
                             <img src="images/certifications/AWS-SSA_CQ.png" alt="AWS Solutions Architect Certificate" class="cert-image" loading="lazy">
                             <div class="cert-overlay">
@@ -351,7 +607,7 @@
                         </div>
                     </a>
 
-                    <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="aws-cloud-practitioner" data-provider="aws">
+                    <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" rel="noopener noreferrer" class="certification-card tilt-card" data-cert="aws-cloud-practitioner" data-provider="aws">
                         <div class="cert-image-container">
                             <img src="images/certifications/aws-cloud-practitioner.png" alt="AWS Cloud Practitioner Certificate" class="cert-image" loading="lazy">
                             <div class="cert-overlay">
@@ -367,7 +623,7 @@
                         </div>
                     </a>
 
-                    <a href="https://www.cloudskillsboost.google/paths/15" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="google-cybersecurity" data-provider="google">
+                    <a href="https://www.cloudskillsboost.google/paths/15" target="_blank" rel="noopener noreferrer" class="certification-card tilt-card" data-cert="google-cybersecurity" data-provider="google">
                         <div class="cert-image-container">
                             <img src="images/certifications/GCP-Cybersecurity.png" alt="Google Cloud Cybersecurity Professional Certificate" class="cert-image" loading="lazy">
                             <div class="cert-overlay">
@@ -383,7 +639,7 @@
                         </div>
                     </a>
 
-                    <a href="https://www.credly.com/org/hashicorp/badge/terraform-associate-003" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="terraform-associate" data-provider="hashicorp">
+                    <a href="https://www.credly.com/org/hashicorp/badge/terraform-associate-003" target="_blank" rel="noopener noreferrer" class="certification-card tilt-card" data-cert="terraform-associate" data-provider="hashicorp">
                         <div class="cert-image-container">
                             <img src="images/certifications/Terraform-003.png" alt="HashiCorp Certified Terraform Associate Certificate" class="cert-image" loading="lazy">
                             <div class="cert-overlay">
@@ -399,7 +655,7 @@
                         </div>
                     </a>
 
-                    <a href="https://www.credly.com/org/isc2/badge/certified-in-cybersecurity-cc" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="isc2-cc" data-provider="isc2">
+                    <a href="https://www.credly.com/org/isc2/badge/certified-in-cybersecurity-cc" target="_blank" rel="noopener noreferrer" class="certification-card tilt-card" data-cert="isc2-cc" data-provider="isc2">
                         <div class="cert-image-container">
                             <img src="images/certifications/ISC2-CC.png" alt="(ISC)² Certified in Cybersecurity Certificate" class="cert-image" loading="lazy">
                             <div class="cert-overlay">
@@ -418,38 +674,28 @@
             </div>
         </section>
 
-        <!-- Certification Modal -->
-        <div class="cert-modal" id="certModal">
-            <div class="cert-modal-content">
-                <button class="cert-modal-close" aria-label="Close modal">
-                    <i class="fas fa-times"></i>
-                </button>
-                <img src="" alt="Certification" id="modalCertImage" class="modal-cert-image">
-            </div>
-        </div>
-
         <section id="contact" class="section section-alt">
             <div class="container">
                 <h2 class="section-title">
-                    <span class="title-underline">Let's Connect</span>
+                    <span class="title-underline gradient-text">Let's Connect</span>
                 </h2>
                 <p class="contact-text">I'm passionate about cloud infrastructure, cybersecurity, and AI. Whether you have a project in mind or just want to connect, I'd love to hear from you.</p>
                 <div class="contact-grid">
-                    <a href="mailto:davidawe00@gmail.com" class="contact-card">
+                    <a href="mailto:davidawe00@gmail.com" class="contact-card tilt-card">
                         <div class="contact-icon">
                             <i class="fas fa-envelope"></i>
                         </div>
                         <h3>Email</h3>
                         <p>davidawe00@gmail.com</p>
                     </a>
-                    <a href="https://www.linkedin.com/in/davidawe" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <a href="https://www.linkedin.com/in/davidawe" target="_blank" rel="noopener noreferrer" class="contact-card tilt-card">
                         <div class="contact-icon linkedin">
                             <i class="fab fa-linkedin-in"></i>
                         </div>
                         <h3>LinkedIn</h3>
                         <p>Connect with me</p>
                     </a>
-                    <a href="https://github.com/davidaUT" target="_blank" rel="noopener noreferrer" class="contact-card">
+                    <a href="https://github.com/davidaUT" target="_blank" rel="noopener noreferrer" class="contact-card tilt-card">
                         <div class="contact-icon github">
                             <i class="fab fa-github"></i>
                         </div>
@@ -463,6 +709,9 @@
 
     <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
         <i class="fas fa-arrow-up"></i>
+        <svg class="scroll-top-progress" viewBox="0 0 100 100">
+            <circle cx="50" cy="50" r="45" class="scroll-top-circle"/>
+        </svg>
     </button>
 
     <!-- Loading Screen -->
@@ -479,7 +728,7 @@
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
-                    <h3>David Awe</h3>
+                    <h3><span class="brand-bracket">&lt;</span>DA<span class="brand-bracket">/&gt;</span></h3>
                     <p>Cloud Engineer & Cybersecurity Professional</p>
                 </div>
                 <div class="footer-links">
@@ -502,7 +751,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 David Awe. All rights reserved.</p>
+                <p>&copy; 2025 David Awe. Crafted with <i class="fas fa-heart" style="color: #f43f5e;"></i> and lots of <i class="fas fa-coffee" style="color: #d97706;"></i></p>
             </div>
         </div>
     </footer>
@@ -511,4 +760,3 @@
     <script src="script.js"></script>
 </body>
 </html>
-
