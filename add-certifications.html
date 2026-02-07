@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Certification Images - Portfolio Helper</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 2rem;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 1rem;
+            padding: 2rem;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+        
+        h1 {
+            color: #2563eb;
+            margin-bottom: 1rem;
+        }
+        
+        .instructions {
+            background: #f8fafc;
+            padding: 1.5rem;
+            border-radius: 0.5rem;
+            margin-bottom: 2rem;
+            border-left: 4px solid #2563eb;
+        }
+        
+        .cert-list {
+            list-style: none;
+            margin: 1.5rem 0;
+        }
+        
+        .cert-list li {
+            padding: 1rem;
+            background: white;
+            border: 2px solid #e2e8f0;
+            border-radius: 0.5rem;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+        
+        .cert-list li strong {
+            color: #2563eb;
+            min-width: 200px;
+        }
+        
+        .file-input-area {
+            border: 2px dashed #cbd5e1;
+            border-radius: 0.5rem;
+            padding: 2rem;
+            text-align: center;
+            margin: 2rem 0;
+            background: #f8fafc;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .file-input-area:hover {
+            border-color: #2563eb;
+            background: #eff6ff;
+        }
+        
+        .file-input-area.dragover {
+            border-color: #2563eb;
+            background: #dbeafe;
+        }
+        
+        input[type="file"] {
+            display: none;
+        }
+        
+        .btn {
+            background: #2563eb;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+        
+        .btn:hover {
+            background: #1e40af;
+            transform: translateY(-2px);
+        }
+        
+        .status {
+            margin-top: 1rem;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            display: none;
+        }
+        
+        .status.success {
+            background: #d1fae5;
+            color: #065f46;
+            border: 1px solid #6ee7b7;
+            display: block;
+        }
+        
+        .status.error {
+            background: #fee2e2;
+            color: #991b1b;
+            border: 1px solid #fca5a5;
+            display: block;
+        }
+        
+        .preview-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 1rem;
+            margin-top: 2rem;
+        }
+        
+        .preview-item {
+            border: 2px solid #e2e8f0;
+            border-radius: 0.5rem;
+            padding: 1rem;
+            text-align: center;
+        }
+        
+        .preview-item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 0.25rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .preview-item .filename {
+            font-size: 0.875rem;
+            color: #64748b;
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📜 Add Certification Images</h1>
+        
+        <div class="instructions">
+            <h2>Instructions</h2>
+            <p style="margin-top: 0.5rem;">To add your certification images to the portfolio:</p>
+            <ol style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                <li>Prepare your certification images (JPG, PNG, or WebP format)</li>
+                <li>Rename them to match the filenames below, or use the file uploader</li>
+                <li>Place them in the <code>images/certifications/</code> folder</li>
+                <li>Refresh your portfolio website to see them</li>
+            </ol>
+        </div>
+        
+        <h2>Required Certification Images</h2>
+        <ul class="cert-list">
+            <li>
+                <strong>azure-ai-102.jpg</strong>
+                <span>Azure AI Engineer Associate (AI-102)</span>
+            </li>
+            <li>
+                <strong>azure-fundamentals.jpg</strong>
+                <span>Azure Fundamentals (AZ-900)</span>
+            </li>
+            <li>
+                <strong>aws-solutions-architect.jpg</strong>
+                <span>AWS Solutions Architect (Cloud Quest)</span>
+            </li>
+            <li>
+                <strong>aws-cloud-practitioner.jpg</strong>
+                <span>AWS Cloud Practitioner</span>
+            </li>
+            <li>
+                <strong>google-cybersecurity.jpg</strong>
+                <span>Google Cloud Cybersecurity Professional Certificate</span>
+            </li>
+            <li>
+                <strong>terraform-associate.jpg</strong>
+                <span>HashiCorp Certified Terraform Associate (003)</span>
+            </li>
+            <li>
+                <strong>isc2-cc.jpg</strong>
+                <span>(ISC)² Certified in Cybersecurity (CC)</span>
+            </li>
+        </ul>
+        
+        <div class="file-input-area" id="dropZone">
+            <p>📁 Drag and drop your certification images here</p>
+            <p style="margin-top: 0.5rem; color: #64748b;">or click to select files</p>
+            <input type="file" id="fileInput" multiple accept="image/*">
+        </div>
+        
+        <div id="status" class="status"></div>
+        
+        <div id="preview" class="preview-grid"></div>
+        
+        <div style="margin-top: 2rem; padding-top: 2rem; border-top: 1px solid #e2e8f0;">
+            <p style="color: #64748b; margin-bottom: 1rem;">
+                <strong>Note:</strong> This helper page will show you which images you have. 
+                You'll need to manually copy the files to the <code>images/certifications/</code> folder 
+                with the correct filenames.
+            </p>
+            <a href="index.html" class="btn">← Back to Portfolio</a>
+        </div>
+    </div>
+    
+    <script>
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const status = document.getElementById('status');
+        const preview = document.getElementById('preview');
+        
+        const requiredFiles = [
+            'azure-ai-102.jpg',
+            'azure-fundamentals.jpg',
+            'aws-solutions-architect.jpg',
+            'aws-cloud-practitioner.jpg',
+            'google-cybersecurity.jpg',
+            'terraform-associate.jpg',
+            'isc2-cc.jpg'
+        ];
+        
+        dropZone.addEventListener('click', () => fileInput.click());
+        
+        dropZone.addEventListener('dragover', (e) => {
+            e.preventDefault();
+            dropZone.classList.add('dragover');
+        });
+        
+        dropZone.addEventListener('dragleave', () => {
+            dropZone.classList.remove('dragover');
+        });
+        
+        dropZone.addEventListener('drop', (e) => {
+            e.preventDefault();
+            dropZone.classList.remove('dragover');
+            handleFiles(e.dataTransfer.files);
+        });
+        
+        fileInput.addEventListener('change', (e) => {
+            handleFiles(e.target.files);
+        });
+        
+        function handleFiles(files) {
+            preview.innerHTML = '';
+            const fileArray = Array.from(files);
+            
+            fileArray.forEach(file => {
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+                    reader.onload = (e) => {
+                        const previewItem = document.createElement('div');
+                        previewItem.className = 'preview-item';
+                        previewItem.innerHTML = `
+                            <img src="${e.target.result}" alt="${file.name}">
+                            <div class="filename">${file.name}</div>
+                            <div style="font-size: 0.75rem; color: #64748b; margin-top: 0.25rem;">
+                                ${requiredFiles.includes(file.name) ? '✅ Correct name' : '⚠️ Rename to match required filename'}
+                            </div>
+                        `;
+                        preview.appendChild(previewItem);
+                    };
+                    reader.readAsDataURL(file);
+                }
+            });
+            
+            if (fileArray.length > 0) {
+                status.className = 'status success';
+                status.textContent = `Loaded ${fileArray.length} image(s). Review the previews above and rename files to match the required filenames before placing them in images/certifications/ folder.`;
+            }
+        }
+    </script>
+</body>
+</html>
+
+
+

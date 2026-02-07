@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - David Awe</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">David Awe</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" aria-label="Toggle dark mode" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-background">
+            <canvas id="particleCanvas" class="particle-canvas"></canvas>
+            <div class="hero-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="title-line">Cloud Engineer &</span>
+                    <span class="title-line">Cybersecurity Professional</span>
+                </h1>
+                <p class="hero-subtitle">Building secure, scalable cloud infrastructure and advancing AI research</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get in Touch</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="Resume/DavidResume.pdf" class="btn btn-outline" id="downloadResume" download>
+                        <span>Download Resume</span>
+                        <i class="fas fa-download"></i>
+                    </a>
+                </div>
+                <div class="hero-scroll">
+                    <a href="#about" class="scroll-indicator">
+                        <span>Scroll</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-underline">About Me</span>
+                </h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-intro">
+                            I'm a passionate Cloud Engineer and Cybersecurity professional with expertise in building secure, scalable infrastructure on AWS and Azure. Currently pursuing a Master's in Cybersecurity while working as a Cloud Engineer at GM Financial, I combine hands-on experience with cutting-edge research in AI and privacy.
+                        </p>
+                        <p>
+                            My work focuses on infrastructure as code, cloud security, and AI integration. I'm particularly interested in the ethical implications of AI and data privacy, which I explore through research at UT Arlington Research Institute.
+                        </p>
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i class="fas fa-cloud"></i>
+                                <div>
+                                    <h4>Cloud Infrastructure</h4>
+                                    <p>AWS, Azure, Terraform</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <div>
+                                    <h4>Cybersecurity</h4>
+                                    <p>Security & Compliance</p>
+                                </div>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-brain"></i>
+                                <div>
+                                    <h4>AI Research</h4>
+                                    <p>LLMs & Privacy</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-underline">Education</span>
+                </h2>
+                <div class="education-grid">
+                    <div class="education-card">
+                        <div class="education-header">
+                            <h3>Master of Science in Cybersecurity and Information Assurance</h3>
+                            <span class="education-date">Expected May 2026</span>
+                        </div>
+                        <p class="education-institution">Western Governors University</p>
+                        <p class="education-location">Salt Lake City, UT</p>
+                    </div>
+
+                    <div class="education-card">
+                        <div class="education-header">
+                            <h3>Bachelor of Science in Computer Science</h3>
+                            <span class="education-date">Expected May 2025</span>
+                        </div>
+                        <p class="education-institution">University of Texas at Arlington</p>
+                        <p class="education-location">Arlington, TX</p>
+                        <div class="coursework">
+                            <h4>Related Coursework:</h4>
+                            <ul class="coursework-list">
+                                <li>Artificial Intelligence (AI)</li>
+                                <li>Information Security</li>
+                                <li>Secure Programming</li>
+                                <li>Operating Systems</li>
+                                <li>Databases</li>
+                                <li>Computer Network</li>
+                                <li>Fundamentals of Software Engineering</li>
+                                <li>Object Oriented Programming</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="education-card">
+                        <div class="education-header">
+                            <h3>Honors Associate of Science & Associate of Art</h3>
+                            <span class="education-date">May 2025</span>
+                        </div>
+                        <p class="education-institution">Tarrant County College</p>
+                        <p class="education-location">Arlington, TX</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-underline">Professional Experience</span>
+                </h2>
+                <div class="experience-timeline">
+                    <div class="experience-item">
+                        <div class="experience-date">May 2025 – Present</div>
+                        <div class="experience-content">
+                            <h3>Cloud Engineer</h3>
+                            <p class="experience-company">GM Financial</p>
+                            <p class="experience-location">Arlington, TX</p>
+                            <ul class="experience-duties">
+                                <li>Deployed and maintained AWS infrastructure using Terraform as IaC</li>
+                                <li>Improved infrastructure deployment time through modular Terraform configurations</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-date">Oct 2024 – May 2025</div>
+                        <div class="experience-content">
+                            <h3>Enterprise Architecture Intern</h3>
+                            <p class="experience-company">GM Financial</p>
+                            <p class="experience-location">Arlington, TX</p>
+                            <ul class="experience-duties">
+                                <li>Developed and maintained enterprise architecture frameworks to align IT strategy with business objectives</li>
+                                <li>Collaborated with senior architects and IT teams to analyze and improve systems and workflows</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-date">Sep 2024 – Present</div>
+                        <div class="experience-content">
+                            <h3>Undergraduate Researcher</h3>
+                            <p class="experience-company">UT Arlington Research Institute</p>
+                            <p class="experience-location">Arlington, TX</p>
+                            <ul class="experience-duties">
+                                <li>Conducted in-depth research on Large Language Models (LLMs), focusing on how they collect, store, and manage personal user information in various applications</li>
+                                <li>Analyzed and documented the ethical and legal implications of data collection by LLMs, including compliance with privacy regulations like GDPR and HIPAA</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-date">July 2024 – Sep 2024</div>
+                        <div class="experience-content">
+                            <h3>Software Engineering Fellow</h3>
+                            <p class="experience-company">HeadStarter AI</p>
+                            <p class="experience-location">Remote</p>
+                            <ul class="experience-duties">
+                                <li>Contributed to the design and implementation of AI-driven projects during a competitive fellowship, using OpenAI, React, and AWS</li>
+                                <li>Built a ReactJS app for tracking food inventory, reducing waste and enhancing meal planning</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <div class="experience-date">May 2024 – Aug 2024</div>
+                        <div class="experience-content">
+                            <h3>Cloud Engineer Intern</h3>
+                            <p class="experience-company">GM Financial</p>
+                            <p class="experience-location">Arlington, TX</p>
+                            <ul class="experience-duties">
+                                <li>Created an AI-integrated ServiceNow chatbot using Natural Language Understanding to enhance user interaction and support</li>
+                                <li>Collaborated with cross-functional teams and gained valuable insight on troubleshooting Azure for our cloud customers during office hours, contributing to the success of cloud project</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-underline">Technical Expertise</span>
+                </h2>
+                <div class="skills-grid">
+                    <div class="skills-category">
+                        <h3>Programming Languages</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">HTML/CSS</span>
+                            <span class="skill-tag">C/C++</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">PowerShell</span>
+                            <span class="skill-tag">Bash</span>
+                            <span class="skill-tag">Azure CLI</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3>Software Development</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Software Design</span>
+                            <span class="skill-tag">Development</span>
+                            <span class="skill-tag">Validation</span>
+                            <span class="skill-tag">Data Structures and Algorithms</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                        </div>
+                    </div>
+
+                    <div class="skills-category">
+                        <h3>Cloud Infrastructure</h3>
+                        <div class="skills-tags">
+                            <span class="skill-tag">Amazon Web Services</span>
+                            <span class="skill-tag">Terraform (IaC)</span>
+                            <span class="skill-tag">Microsoft Azure</span>
+                            <span class="skill-tag">Azure-DevOps (CI/CD)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications" class="section">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-underline">Professional Certifications</span>
+                </h2>
+                <p class="section-subtitle">Industry-recognized credentials validating expertise in cloud, security, and infrastructure</p>
+                <div class="certifications-grid">
+                    <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="azure-ai-102" data-provider="microsoft">
+                        <div class="cert-image-container">
+                            <img src="images/certifications/azure-ai-102.png" alt="Azure AI Engineer Associate Certificate" class="cert-image" loading="lazy">
+                            <div class="cert-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Verify Credential</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-badge microsoft">Microsoft</div>
+                            <h3>Azure AI Engineer Associate</h3>
+                            <p class="cert-code">AI-102</p>
+                            <p class="cert-verify"><i class="fas fa-check-circle"></i> Verified Credential</p>
+                        </div>
+                    </a>
+
+                    <a href="https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals/" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="azure-fundamentals" data-provider="microsoft">
+                        <div class="cert-image-container">
+                            <img src="images/certifications/azure-fundamentals.png" alt="Azure Fundamentals Certificate" class="cert-image" loading="lazy">
+                            <div class="cert-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Verify Credential</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-badge microsoft">Microsoft</div>
+                            <h3>Azure Fundamentals</h3>
+                            <p class="cert-code">AZ-900</p>
+                            <p class="cert-verify"><i class="fas fa-check-circle"></i> Verified Credential</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.credly.com/org/amazon-web-services/badge/aws-cloud-quest-solutions-architect" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="aws-solutions-architect" data-provider="aws">
+                        <div class="cert-image-container">
+                            <img src="images/certifications/AWS-SSA_CQ.png" alt="AWS Solutions Architect Certificate" class="cert-image" loading="lazy">
+                            <div class="cert-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Verify Credential</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-badge aws">Amazon Web Services</div>
+                            <h3>Solutions Architect</h3>
+                            <p class="cert-code">Cloud Quest</p>
+                            <p class="cert-verify"><i class="fas fa-check-circle"></i> Verified Credential</p>
+                        </div>
+                    </a>
+
+                    <a href="https://aws.amazon.com/certification/certified-cloud-practitioner/" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="aws-cloud-practitioner" data-provider="aws">
+                        <div class="cert-image-container">
+                            <img src="images/certifications/aws-cloud-practitioner.png" alt="AWS Cloud Practitioner Certificate" class="cert-image" loading="lazy">
+                            <div class="cert-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Verify Credential</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-badge aws">Amazon Web Services</div>
+                            <h3>Cloud Practitioner</h3>
+                            <p class="cert-code">Foundational</p>
+                            <p class="cert-verify"><i class="fas fa-check-circle"></i> Verified Credential</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.cloudskillsboost.google/paths/15" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="google-cybersecurity" data-provider="google">
+                        <div class="cert-image-container">
+                            <img src="images/certifications/GCP-Cybersecurity.png" alt="Google Cloud Cybersecurity Professional Certificate" class="cert-image" loading="lazy">
+                            <div class="cert-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Verify Credential</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-badge google">Google Cloud</div>
+                            <h3>Cybersecurity Professional</h3>
+                            <p class="cert-code">Certificate</p>
+                            <p class="cert-verify"><i class="fas fa-check-circle"></i> Verified Credential</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.credly.com/org/hashicorp/badge/terraform-associate-003" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="terraform-associate" data-provider="hashicorp">
+                        <div class="cert-image-container">
+                            <img src="images/certifications/Terraform-003.png" alt="HashiCorp Certified Terraform Associate Certificate" class="cert-image" loading="lazy">
+                            <div class="cert-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Verify Credential</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-badge hashicorp">HashiCorp</div>
+                            <h3>Terraform Associate</h3>
+                            <p class="cert-code">HCTA0-003</p>
+                            <p class="cert-verify"><i class="fas fa-check-circle"></i> Verified Credential</p>
+                        </div>
+                    </a>
+
+                    <a href="https://www.credly.com/org/isc2/badge/certified-in-cybersecurity-cc" target="_blank" rel="noopener noreferrer" class="certification-card" data-cert="isc2-cc" data-provider="isc2">
+                        <div class="cert-image-container">
+                            <img src="images/certifications/ISC2-CC.png" alt="(ISC)² Certified in Cybersecurity Certificate" class="cert-image" loading="lazy">
+                            <div class="cert-overlay">
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>Verify Credential</span>
+                            </div>
+                        </div>
+                        <div class="cert-info">
+                            <div class="cert-badge isc2">(ISC)²</div>
+                            <h3>Certified in Cybersecurity</h3>
+                            <p class="cert-code">CC</p>
+                            <p class="cert-verify"><i class="fas fa-check-circle"></i> Verified Credential</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certification Modal -->
+        <div class="cert-modal" id="certModal">
+            <div class="cert-modal-content">
+                <button class="cert-modal-close" aria-label="Close modal">
+                    <i class="fas fa-times"></i>
+                </button>
+                <img src="" alt="Certification" id="modalCertImage" class="modal-cert-image">
+            </div>
+        </div>
+
+        <section id="contact" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">
+                    <span class="title-underline">Let's Connect</span>
+                </h2>
+                <p class="contact-text">I'm passionate about cloud infrastructure, cybersecurity, and AI. Whether you have a project in mind or just want to connect, I'd love to hear from you.</p>
+                <div class="contact-grid">
+                    <a href="mailto:davidawe00@gmail.com" class="contact-card">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>davidawe00@gmail.com</p>
+                    </a>
+                    <a href="https://www.linkedin.com/in/davidawe" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon linkedin">
+                            <i class="fab fa-linkedin-in"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>Connect with me</p>
+                    </a>
+                    <a href="https://github.com/davidaUT" target="_blank" rel="noopener noreferrer" class="contact-card">
+                        <div class="contact-icon github">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>View my projects</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-ring"></div>
+            <div class="loader-text">Loading Portfolio</div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>David Awe</h3>
+                    <p>Cloud Engineer & Cybersecurity Professional</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#experience">Experience</a>
+                    <a href="#certifications">Certifications</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.linkedin.com/in/davidawe" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/davidaUT" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:davidawe00@gmail.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 David Awe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
